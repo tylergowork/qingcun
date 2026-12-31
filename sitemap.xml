@@ -1,9 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://tylergowork.github.io/qingcun/</loc></url>
-<url><loc>https://tylergowork.github.io/qingcun/help/</loc></url>
-<url><loc>https://tylergowork.github.io/qingcun/changelog/</loc></url>
-<url><loc>https://tylergowork.github.io/qingcun/terms/</loc></url>
-<url><loc>https://tylergowork.github.io/qingcun/privacy/</loc></url>
-<url><loc>https://tylergowork.github.io/qingcun/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/en/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/en/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/en/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/en/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/en/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/en/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/zh-tw/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/zh-tw/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/zh-tw/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/zh-tw/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/zh-tw/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/zh-tw/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ja/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ja/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ja/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ja/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ja/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ja/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ko/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ko/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ko/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ko/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ko/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ko/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/de/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/de/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/de/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/de/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/de/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/de/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/es/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/es/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/es/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/es/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/es/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/es/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/fr/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/fr/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/fr/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/fr/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/fr/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/fr/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/it/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/it/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/it/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/it/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/it/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/it/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/pt-br/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/pt-br/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/pt-br/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/pt-br/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/pt-br/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/pt-br/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ru/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ru/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ru/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ru/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ru/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/ru/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/id/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/id/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/id/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/id/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/id/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/id/help/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/vi/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/vi/privacy/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/vi/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/vi/licenses/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/vi/changelog/</loc></url>
+  <url><loc>https://tylergowork.github.io/qingcun/vi/help/</loc></url>
 </urlset>

@@ -1,11 +1,11 @@
 const menu = document.querySelector('.menu')
 const closeMenu = () => menu.setAttribute('aria-expanded', 'false')
-menu.addEventListener('click', () =>
+menu?.addEventListener('click', () =>
   menu.setAttribute('aria-expanded', String(menu.getAttribute('aria-expanded') !== 'true')),
 )
-document.querySelector('#main-nav').addEventListener('click', closeMenu)
+document.querySelector('#main-nav')?.addEventListener('click', closeMenu)
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+  if (e.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') {
     closeMenu()
     menu.focus()
   }
@@ -15,6 +15,7 @@ if (film) {
   const card = document.querySelector('.visual')
   const play = document.querySelector('#bigPlay')
   const link = document.querySelector('#playLink')
+  const startLabel = link.querySelector('span').textContent
   const expand = document.querySelector('#expand')
   card.classList.add('enhanced')
   film.controls = false
@@ -24,7 +25,7 @@ if (film) {
     film.controls = !film.ended
     play.hidden = !film.ended
     card.classList.toggle('watching', !film.ended)
-    link.querySelector('span').textContent = playing ? '暂停示例' : '播放示例'
+    link.querySelector('span').textContent = playing ? link.dataset.pause || '暂停示例' : startLabel
     link.querySelector('path').setAttribute('d', playing ? 'M7 5h3v14H7zM15 5h3v14h-3z' : 'M7 4v16l13-8Z')
   }
   const toggle = async (event) => {
